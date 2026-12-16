@@ -1,0 +1,25 @@
+[package]
+name = "crenspire-activitylog"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+repository = "https://github.com/crenspire/laravel-rust-activitylog"
+description = "Log what the users of a Laravel Rust application do: manual activities, model events, batches, and cleanup."
+keywords = ["laravel", "activity-log", "audit", "model-events"]
+categories = ["web-programming", "database"]
+readme = "README.md"
+include = ["src/**", "database/migrations/**", "build.rs", "Cargo.toml", "README.md", "LICENSE"]
+
+[lib]
+name = "crenspire_activitylog"
+
+[dependencies]
+laravel-rust = { version = "0.3", default-features = false, features = ["database"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", default-features = false, features = ["rt"] }
+
+[dev-dependencies]
+laravel-rust = { version = "0.3", default-features = false, features = ["database-sqlite"] }
