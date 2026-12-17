@@ -1,7 +1,7 @@
 //! Log what the users of a [Laravel Rust](https://laravel.com/rust) application do: who did what
 //! to which model, in the spirit of `spatie/laravel-activitylog`.
 //!
-//! This crate targets Laravel Rust 0.3, which is in beta, and may need changes when the
+//! This crate targets Laravel Rust 0.4, which is in beta, and may need changes when the
 //! framework releases breaking changes.
 //!
 //! # Installation
